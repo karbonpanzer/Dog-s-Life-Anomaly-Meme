@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<ModMetaData>
+    <name>Dog's Lfie Anomaly Soundtrack</name>
+    <description>Temp</description>
+    <author>karbonpanzer</author>
+    <packageId>kp.dogslife</packageId>
+    <supportedVersions>  
+        <li>1.7</li>        
+    </supportedVersions>
+</ModMetaData>

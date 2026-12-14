@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MusicSequenceDef[defName="HorrorRelax"]/songs</xpath>
+    <value>
+      <li>DS_Dog_Pound</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MusicSequenceDef[defName="HorrorTension"]/songs</xpath>
+    <value>
+      <li>DS_Dog_Pound</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MusicSequenceDef[defName="HorrorCombat"]/songs</xpath>
+    <value>
+      <li>DS_Dog_Pound</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MusicSequenceDef[defName="HorrorMonolithAdvanced"]/songs</xpath>
+    <value>
+      <li>DS_Dog_Pound</li>
+    </value>
+  </Operation>
+
+</Patch>

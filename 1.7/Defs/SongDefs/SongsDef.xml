@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <SongDef>
+    <defName>DS_Dog_Pound</defName>
+    <clipPath>Dog_Pound</clipPath>
+    <tense>true</tense>
+    <volume>0.8</volume>
+  </SongDef>
+
+</Defs>
